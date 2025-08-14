@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Repalm</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Test work">
+  <meta name="keywords" content="Repalm, product, css, html">
+  <meta name="author" content="Rubtsov Artem">
+</head>
+<body>
+  <div class="container">
+    <section aria-labelledby="product-card-title" class="card">
+      <h2 id="product-card-title">Картка товару</h2>
+      <div class="product-wrap">
+        <article class="product-card" aria-label="Картка товару">
+          <button class="favorite" aria-label="Додати в улюблені" title="Додати в улюблені">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.716-4.046-9.07-7.016C1.01 11.79 1.293 8.9 3.343 7.15c2.05-1.75 5.03-1.41 6.857.53L12 9.56l1.8-1.88c1.83-1.94 4.807-2.28 6.856-.53 2.05 1.75 2.334 4.64.413 6.834C18.716 16.954 12 21 12 21z"/></svg>
+          </button>
+
+          <div class="product-media" role="img" aria-label="Зображення товару">
+            <div class="img-box" aria-hidden="true">
+               <img 
+                src="./images/phone.webp" 
+                alt="product" 
+                width="150" 
+                height="150"
+                loading="lazy">
+                
+            </div>
+          </div>
+
+          <h3 class="product-title">
+            Мобільний телефон Samsung Galaxy A16 8/256GB Black 
+          </h3>
+          <p class="product-desc">
+            Екран (6.7", Super AMOLED, 2340x1080) / MediaTek Helio G99 
+          </p>
+
+          <div class="price-row" aria-label="Ціни">
+            <span class="price-old" aria-label="Стара ціна">₴2 999</span>
+            <span class="price-new" aria-label="Нова ціна">₴2 199</span>
+          </div>
+
+          <div class="actions">
+            <button class="btn" type="button" aria-label="Додати в кошик">Додати в кошик</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="menu-title" class="card">
+      <h2 id="menu-title">Випадаюче меню</h2>
+      <nav class="nav" aria-label="Головна навігація">
+        
+        <ul class="menu">
+          <li><a href="#">Головна</a></li>
+          <li>
+            <a href="#" aria-haspopup="true" aria-expanded="false">Продукти</a>
+            <ul class="submenu" aria-label="Підменю Продукти">
+              <li><a href="#">Ноутбуки</a></li>
+              <li><a href="#">Телефони</a></li>
+              <li><a href="#">Планшети</a></li>
+              <li><a href="#">Аксесуари</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#" aria-haspopup="true" aria-expanded="false">Послуги</a>
+            <ul class="submenu" aria-label="Підменю Послуги">
+              <li><a href="#">Доставка</a></li>
+              <li><a href="#">Гарантія</a></li>
+              <li><a href="#">Технічна підтримка</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Про нас</a></li>
+          <li><a href="#">Контакти</a></li>
+        </ul>
+      </nav>
+    </section>
+  </div>
+</body>
+</html>
